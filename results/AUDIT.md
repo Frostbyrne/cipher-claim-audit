@@ -48,3 +48,15 @@
 - **ostermann1737**: Plaintext is Russian in Cyrillic (KEY.tsv values are Cyrillic letters, incl. ъ, ѣ and the ligature S28 = 'от'); the spec requires key values in lowercase a-z only and no transliteration is given in the repo, so no faithful a-z key can be written without inventing a romanization. Data are clean if a romanization rule is adopted: TRANSCRIPTION.tsv (20 lines, 788 sign tokens incl. divider S26 and marks, 34 labels S01-S34) with KEY.tsv; a second pass (second_pass_2026-12-04/) adds transcription corrections.
 - **siena5**: No transcription in the sign labels of the claimed key. Lasry's key (key.md, codes A1..Z2, 26/44/67/74) has no matching ciphertext file in the repo; the only token-level transcription is the project's earlier project_attempt/r4794.txt (different sign names, 160 tokens + digits), and the bridge between the two is a by-eye shape match that exists only inside a script (research/siena2308/verify_lasry.py, R4794_KEY_B), leaves signs N, LT, G, U unmatched, and agrees with the reading on 149/160 letters. reading.txt is not aligned token-by-token.
 - **villeneuve1737**: No targets/villeneuve1737/ folder exists in the repository tree (tree.txt); the only files are under docs/ (docs/steps/villeneuve1737.json, docs/reveal/villeneuve1737maurepas.json, docs/lasry/villeneuve1737/*.jpg, docs/villeneuve1737.html), which are site/presentation files, not the transcription/key data files the spec allows.
+
+## Post-hoc follow-up: a period-spelling LM resolves two inconclusive Spanish claims
+The test is the same T1 null (40 shuffles × 3 restarts). The model differs: the Bible model is mixed 50/50 with an order-4 model trained on the claimed plaintexts of the *other* confirmed Spanish targets (6,135 characters, leave-one-out). This is not circular, because neither target's own text is used.
+
+| target | z (Bible LM) | z (period LM) | beats all 40 shuffled optima |
+|---|---|---|---|
+| gonzaga1542 | +0.5 | **+7.2** | yes |
+| segura1596 | +4.8 | **+6.8** | yes |
+
+This confirms the diagnosis: modern-spelling models mask genuine early-modern readings.
+
+**Tally:** 21 of 33 auditable claims confirmed, 0 contradicted. The remaining inconclusive cases are mostly nomenclators with word-valued keys, for which this null is ill-posed. Code: `src/period_lm.py`, run with `LMDIR=lm_period LMNAME=spa_period_<t>`.

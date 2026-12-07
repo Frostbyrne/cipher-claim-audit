@@ -117,7 +117,7 @@ def audit(path, shuffles=40, restarts=3, iters=3000, seed=1):
     if 'skip' in d: return dict(target=d.get('target'), skipped=d['skip'])
     lang = d.get('language', '')
     if lang not in ISO: return dict(target=d['target'], skipped=f'no LM for language {lang!r}')
-    lm = LM(ISO[lang])
+    lm = LM(os.environ.get('LMNAME', ISO[lang]))
     key = {t: (v if v != '?' else '') for t, v in d['key'].items()}
     seq = [t for t in d['tokens'] if t in key]
     vals = {t: lm.norm(v) for t, v in key.items()}

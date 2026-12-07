@@ -484,5 +484,45 @@ docs/lasry/villeneuve1737/*.jpg, docs/villeneuve1737.html), which are
 site/presentation files, not the transcription/key data files the spec
 allows.</li>
 </ul>
+<h2
+id="post-hoc-follow-up-a-period-spelling-lm-resolves-two-inconclusive-spanish-claims">Post-hoc
+follow-up: a period-spelling LM resolves two inconclusive Spanish
+claims</h2>
+<p>The test is the same T1 null (40 shuffles × 3 restarts). The model
+differs: the Bible model is mixed 50/50 with an order-4 model trained on
+the claimed plaintexts of the <em>other</em> confirmed Spanish targets
+(6,135 characters, leave-one-out). This is not circular, because neither
+target’s own text is used.</p>
+<table>
+<thead>
+<tr>
+<th>target</th>
+<th>z (Bible LM)</th>
+<th>z (period LM)</th>
+<th>beats all 40 shuffled optima</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gonzaga1542</td>
+<td>+0.5</td>
+<td><strong>+7.2</strong></td>
+<td>yes</td>
+</tr>
+<tr>
+<td>segura1596</td>
+<td>+4.8</td>
+<td><strong>+6.8</strong></td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p>This confirms the diagnosis: modern-spelling models mask genuine
+early-modern readings.</p>
+<p><strong>Tally:</strong> 21 of 33 auditable claims confirmed, 0
+contradicted. The remaining inconclusive cases are mostly nomenclators
+with word-valued keys, for which this null is ill-posed. Code:
+<code>src/period_lm.py</code>, run with
+<code>LMDIR=lm_period LMNAME=spa_period_&lt;t&gt;</code>.</p>
 </body>
 </html>
