@@ -1,0 +1,4 @@
+{
+ "target": "ostermann1737",
+ "skip": "Plaintext is Russian in Cyrillic (KEY.tsv values are Cyrillic letters, incl. ъ, ѣ and the ligature S28 = 'от'); the spec requires key values in lowercase a-z only and no transliteration is given in the repo, so no faithful a-z key can be written without inventing a romanization. Data are clean if a romanization rule is adopted: TRANSCRIPTION.tsv (20 lines, 788 sign tokens incl. divider S26 and marks, 34 labels S01-S34) with KEY.tsv; a second pass (second_pass_2026-12-04/) adds transcription corrections."
+}

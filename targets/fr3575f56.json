@@ -1,0 +1,4 @@
+{
+ "target": "fr3575f56",
+ "skip": "Result is George Lasry's (BnF cipher research report); the repo holds only his metadata, short reading excerpts and translations (lasry_entry.md, lasry/report/*). No transcription of the cipher signs and no key table are in the repository (profile key: 'unknown')."
+}

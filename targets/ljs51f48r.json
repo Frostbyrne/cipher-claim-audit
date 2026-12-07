@@ -1,0 +1,4 @@
+{
+ "target": "ljs51f48r",
+ "skip": "Plaintext is Arabic in Arabic script (key.json values are Arabic letters, one ambiguous 'ح/ش'); the spec requires key values in lowercase a-z only and the repo gives no romanization, so no faithful a-z key can be written. Data exist if a romanization rule is adopted: transcription.txt (ff. 48r-48v and 21r l.1-5, 290 sign tokens, 29 labels, | = dividers) with key.json (29 entries)."
+}

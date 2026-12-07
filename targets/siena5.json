@@ -1,0 +1,4 @@
+{
+ "target": "siena5",
+ "skip": "No transcription in the sign labels of the claimed key. Lasry's key (key.md, codes A1..Z2, 26/44/67/74) has no matching ciphertext file in the repo; the only token-level transcription is the project's earlier project_attempt/r4794.txt (different sign names, 160 tokens + digits), and the bridge between the two is a by-eye shape match that exists only inside a script (research/siena2308/verify_lasry.py, R4794_KEY_B), leaves signs N, LT, G, U unmatched, and agrees with the reading on 149/160 letters. reading.txt is not aligned token-by-token."
+}

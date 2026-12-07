@@ -1,0 +1,36 @@
+[
+ {
+  "target": "soria1523",
+  "language": "es",
+  "cipher_type": "mixed",
+  "n_tokens": 1963,
+  "n_types": 48,
+  "n_unread": 10,
+  "plain_chars": 2161,
+  "S_claim": -2.6733531951904297,
+  "S_real_best": -1.970401644706726,
+  "S_shuf_mean": -2.0703800678253175,
+  "S_shuf_sd": 0.015146720327913213,
+  "S_shuf_max": -2.0445973873138428,
+  "z_claim": -39.80882424123987,
+  "p_emp": 1.0
+ },
+ {
+  "target": "stowe166",
+  "language": "en",
+  "cipher_type": "letter",
+  "n_tokens": 126,
+  "n_types": 19,
+  "n_unread": 0,
+  "plain_chars": 126,
+  "S_claim": -3.428377866744995,
+  "S_real_best": -4.090280055999756,
+  "S_shuf_mean": -4.581551587581634,
+  "S_shuf_sd": 0.17151463314805648,
+  "S_shuf_max": -4.274835586547852,
+  "z_claim": 6.723471342769836,
+  "p_emp": 0.024390243902439025,
+  "blind_agreement": 0.07936507936507936,
+  "blind_S": -2.685706
+ }
+]

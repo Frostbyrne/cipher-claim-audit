@@ -1,0 +1,239 @@
+{
+ "target": "stowe166",
+ "language": "en",
+ "cipher_type": "letter",
+ "tokens": [
+  "б",
+  "ȝ",
+  "ш",
+  "+",
+  "λ",
+  "2",
+  "α",
+  "ȝ",
+  "&",
+  "ʋ",
+  "|",
+  "ш",
+  "ʋ",
+  "ȝ",
+  "2",
+  "ʋ",
+  "9",
+  "α",
+  "9",
+  "ǂ",
+  "&",
+  "3",
+  "ǂ",
+  "ʋ",
+  "ȝ",
+  "α",
+  "ш",
+  "f",
+  "ǂ",
+  "&",
+  "4",
+  "ʋ",
+  "ш",
+  "9",
+  "f",
+  "ʋ",
+  "ω",
+  "ʋ",
+  "ȝ",
+  "ш",
+  "ǂ",
+  "ȝ",
+  "б",
+  "&",
+  "α",
+  "ω",
+  "α",
+  "б",
+  "9",
+  "9",
+  "ʋ",
+  "f",
+  "ω",
+  "б",
+  "ǂ",
+  "ȝ",
+  "ʋ",
+  "ω",
+  "α",
+  "ω",
+  "4",
+  "ʋ",
+  "9",
+  "3",
+  "б",
+  "2",
+  "ʋ",
+  "α",
+  "8",
+  "ω",
+  "4",
+  "ʋ",
+  "2",
+  "α",
+  "ȝ",
+  "&",
+  "ω",
+  "б",
+  "+",
+  "3",
+  "ʋ",
+  "ω",
+  "α",
+  "4",
+  "б",
+  "ш",
+  "ʋ",
+  "ω",
+  "4",
+  "ʋ",
+  "б",
+  "α",
+  "ш",
+  "ʋ",
+  "f",
+  "□",
+  "ʋ",
+  "ȝ",
+  "ω",
+  "α",
+  "8",
+  "ω",
+  "4",
+  "ʋ",
+  "λ",
+  "α",
+  "ш",
+  "ȝ",
+  "б",
+  "ʋ",
+  "4",
+  "ʋ",
+  "ǂ",
+  "f",
+  "ʋ",
+  "α",
+  "8",
+  "ω",
+  "4",
+  "ʋ",
+  "2",
+  "f",
+  "α",
+  "π",
+  "ȝ",
+  "ʋ"
+ ],
+ "key": {
+  "б": "g",
+  "+": "b",
+  "2": "c",
+  "ш": "d",
+  "ʋ": "e",
+  "8": "f",
+  "4": "h",
+  "ǂ": "i",
+  "3": "l",
+  "□": "m",
+  "ȝ": "n",
+  "α": "o",
+  "9": "p",
+  "f": "r",
+  "&": "s",
+  "ω": "t",
+  "π": "w",
+  "λ": "y",
+  "|": "q"
+ },
+ "claimed_plaintext": "and by consequence popislie nourished pretending so to appertaine to the place of the constable to haue the gouerment of the younge heire of the crowne",
+ "n_tokens_unread": 0,
+ "source_files": [
+  "targets/stowe166/NOTES.md",
+  "targets/stowe166/texts/key.md",
+  "targets/stowe166/f59_r7772.txt",
+  "targets/stowe166/reading.txt"
+ ],
+ "notes": "Simple substitution of English with a few homophones/polyphones and person code signs. ONLY f. 59 (R7772) is transcribed sign by sign in the repo (126 signs, aligned letter for letter with its decrypt); the other cipher passages (R7770-R7775, ~1035 signs total) exist only as readings in reading.txt, so they are not included. Tokens: sign characters of f59_r7772.txt L1-L4 (word spaces, comma and [blot] dropped). Key = NOTES/texts/key.md table; polyphonic б (g, also a) and ш (d, u/v) given their first listed value, alternatives in key_alternatives. In the aligned f. 59 decrypt, б reads a in 'and, appertaine, place, constable, haue' and g in 'pretending, younge'; ш reads u in 'consequence, nourished, gouerment, younge' and d in 'and'. Person code signs (9 standing alone, n, £, 4̇) do not occur on f. 59.",
+ "key_alternatives": {
+  "б": [
+   "g",
+   "a"
+  ],
+  "6": [
+   "g",
+   "a"
+  ],
+  "ш": [
+   "d",
+   "u",
+   "v"
+  ]
+ },
+ "observed_values_f59": {
+  "б": [
+   "a",
+   "g"
+  ],
+  "ȝ": [
+   "n"
+  ],
+  "ш": [
+   "d",
+   "u"
+  ],
+  "+": [
+   "b"
+  ],
+  "λ": [
+   "y"
+  ],
+  "2": [
+   "c"
+  ],
+  "α": [
+   "o"
+  ],
+  "&": [
+   "s"
+  ],
+  "ʋ": [
+   "e"
+  ],
+  "|": [
+   "q"
+  ],
+  "9": [
+   "p"
+  ],
+  "ǂ": [
+   "i"
+  ],
+  "3": [
+   "l"
+  ],
+  "f": [
+   "r"
+  ],
+  "4": [
+   "h"
+  ],
+  "ω": [
+   "t"
+  ],
+  "8": [
+   "f"
+  ],
+  "□": [
+   "m"
+  ],
+  "π": [
+   "w"
+  ]
+ }
+}

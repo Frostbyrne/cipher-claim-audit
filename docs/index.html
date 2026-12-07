@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Audit of claimed cipher decryptions</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Audit of claimed cipher decryptions</h1>
+</header>
+<h1
+id="audit-of-cyphersolver-complete-key-from-ciphertext-alone-readings">Audit
+of cyphersolver ‘complete, key from ciphertext alone’ readings</h1>
+<p>33 audited · 19 confirmed statistically · 0 confirmed by blind
+re-solve only · 5 independently re-solved blind with at least 80%
+agreement · 14 inconclusive · 8 not auditable from the repository’s
+files</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>target</th>
+<th>lang</th>
+<th>type</th>
+<th>tokens</th>
+<th>S claim</th>
+<th>S shuffled (mean / max)</th>
+<th>z</th>
+<th>blind agreement</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>morier1808</td>
+<td>en</td>
+<td>mixed</td>
+<td>3856</td>
+<td>-2.71</td>
+<td>-4.48 / -4.45</td>
+<td>+90.8</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>alfonso1576</td>
+<td>it</td>
+<td>letter</td>
+<td>3698</td>
+<td>-2.43</td>
+<td>-4.45 / -4.37</td>
+<td>+59.9</td>
+<td>91%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>becker1865</td>
+<td>de</td>
+<td>letter</td>
+<td>682</td>
+<td>-2.50</td>
+<td>-4.93 / -4.71</td>
+<td>+28.6</td>
+<td>97%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>senisteros1605</td>
+<td>es</td>
+<td>letter</td>
+<td>1249</td>
+<td>-2.76</td>
+<td>-4.30 / -4.14</td>
+<td>+24.2</td>
+<td>78%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>delcarretto1576</td>
+<td>it</td>
+<td>letter</td>
+<td>804</td>
+<td>-2.52</td>
+<td>-3.80 / -3.65</td>
+<td>+21.9</td>
+<td>99%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>siena25</td>
+<td>it</td>
+<td>letter</td>
+<td>496</td>
+<td>-2.92</td>
+<td>-4.53 / -4.39</td>
+<td>+21.2</td>
+<td>90%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>taulet1866</td>
+<td>es</td>
+<td>letter</td>
+<td>695</td>
+<td>-2.56</td>
+<td>-4.12 / -3.96</td>
+<td>+21.0</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>lopehurtado1520</td>
+<td>es</td>
+<td>letter</td>
+<td>3675</td>
+<td>-2.71</td>
+<td>-3.70 / -3.61</td>
+<td>+20.1</td>
+<td>92%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>decode4282</td>
+<td>la</td>
+<td>mixed</td>
+<td>1084</td>
+<td>-2.43</td>
+<td>-3.61 / -3.46</td>
+<td>+17.4</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>egmond</td>
+<td>fr</td>
+<td>letter</td>
+<td>726</td>
+<td>-2.59</td>
+<td>-4.45 / -4.21</td>
+<td>+16.9</td>
+<td>27%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>gonzalez1913</td>
+<td>es</td>
+<td>letter</td>
+<td>290</td>
+<td>-2.44</td>
+<td>-4.63 / -4.38</td>
+<td>+16.7</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>musty1864</td>
+<td>en</td>
+<td>letter</td>
+<td>2047</td>
+<td>-4.48</td>
+<td>-5.15 / -5.05</td>
+<td>+16.1</td>
+<td>20%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>labbe1582</td>
+<td>fr</td>
+<td>letter</td>
+<td>535</td>
+<td>-3.17</td>
+<td>-4.36 / -4.19</td>
+<td>+15.7</td>
+<td>29%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>asang1662</td>
+<td>pl</td>
+<td>letter</td>
+<td>320</td>
+<td>-3.11</td>
+<td>-4.30 / -4.11</td>
+<td>+13.7</td>
+<td>0%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>burr1804</td>
+<td>en</td>
+<td>letter</td>
+<td>132</td>
+<td>-2.65</td>
+<td>-4.51 / -4.17</td>
+<td>+12.0</td>
+<td>10%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>swieten1759</td>
+<td>fr</td>
+<td>syllabic</td>
+<td>553</td>
+<td>-2.41</td>
+<td>-2.61 / -2.52</td>
+<td>+6.8</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>stowe166</td>
+<td>en</td>
+<td>letter</td>
+<td>126</td>
+<td>-3.43</td>
+<td>-4.58 / -4.27</td>
+<td>+6.7</td>
+<td>8%</td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>siena18</td>
+<td>la</td>
+<td>letter</td>
+<td>1459</td>
+<td>-3.36</td>
+<td>-3.62 / -3.55</td>
+<td>+6.4</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>nino1522</td>
+<td>es</td>
+<td>mixed</td>
+<td>260</td>
+<td>-2.59</td>
+<td>-3.19 / -2.91</td>
+<td>+5.4</td>
+<td></td>
+<td><strong>CONFIRMED-STAT</strong></td>
+</tr>
+<tr>
+<td>segura1596</td>
+<td>es</td>
+<td>letter</td>
+<td>125</td>
+<td>-2.26</td>
+<td>-2.91 / -2.62</td>
+<td>+4.8</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>auckland1918</td>
+<td>en</td>
+<td>letter</td>
+<td>399</td>
+<td>-3.43</td>
+<td>-3.80 / -3.65</td>
+<td>+4.3</td>
+<td>12%</td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>siena2023</td>
+<td>it</td>
+<td>mixed</td>
+<td>4254</td>
+<td>-3.26</td>
+<td>-3.38 / -3.31</td>
+<td>+3.6</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>fuerstenberg1659</td>
+<td>de</td>
+<td>letter</td>
+<td>345</td>
+<td>-4.46</td>
+<td>-4.56 / -4.40</td>
+<td>+1.0</td>
+<td>12%</td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>gonzaga1542</td>
+<td>es</td>
+<td>syllabic</td>
+<td>707</td>
+<td>-2.39</td>
+<td>-2.40 / -2.34</td>
+<td>+0.5</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>branicki1757</td>
+<td>fr</td>
+<td>mixed</td>
+<td>9601</td>
+<td>-2.75</td>
+<td>-1.46 / -1.41</td>
+<td>-20.8</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>mniszech1714</td>
+<td>pl</td>
+<td>syllabic</td>
+<td>232</td>
+<td>-3.31</td>
+<td>-2.52 / -2.45</td>
+<td>-23.1</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>soglia1848</td>
+<td>it</td>
+<td>nomenclator</td>
+<td>387</td>
+<td>-2.62</td>
+<td>-1.90 / -1.85</td>
+<td>-27.4</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>soria1523</td>
+<td>es</td>
+<td>mixed</td>
+<td>1963</td>
+<td>-2.67</td>
+<td>-2.07 / -2.04</td>
+<td>-39.8</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>rusdorff1625</td>
+<td>la</td>
+<td>mixed</td>
+<td>438</td>
+<td>-2.52</td>
+<td>-2.00 / -1.98</td>
+<td>-49.8</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>saintluc1586</td>
+<td>fr</td>
+<td>nomenclator</td>
+<td>1315</td>
+<td>-3.20</td>
+<td>-2.20 / -2.16</td>
+<td>-51.3</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>exiles1736</td>
+<td>pl</td>
+<td>mixed</td>
+<td>2850</td>
+<td>-3.40</td>
+<td>-2.81 / -2.79</td>
+<td>-91.4</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>bagno1652</td>
+<td>it</td>
+<td>nomenclator</td>
+<td>1796</td>
+<td>-2.45</td>
+<td>-1.53 / -1.51</td>
+<td>-121.4</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+<tr>
+<td>ferdinand1619</td>
+<td>de</td>
+<td>mixed</td>
+<td>4187</td>
+<td>-3.22</td>
+<td>-1.85 / -1.84</td>
+<td>-172.4</td>
+<td></td>
+<td><strong>INCONCLUSIVE</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="not-auditable">Not auditable</h2>
+<ul>
+<li><strong>blasco1597</strong>: No cipher transcription in the repo:
+NOTES.md says the transcription of the cipher is not in Lasry’s PDF or
+the folder (requested from him); key only as an image (lasry/report
+key_1.png); readable.md is plaintext only. Only a 21-figure spot-check
+fragment exists. No aligned token-by-token decryption.</li>
+<li><strong>burr1808</strong>: Period-6 Vigenère over numbers 1-26
+(key.txt: cipher = plain + shift by key place, key restarting at each
+section), so the same cipher number stands for different letters by
+position; there is no single token-type -&gt; value key as the spec
+requires. Data available: transcription.txt / numbers_*.txt (about 967
+numbers, English) and key.txt (shift table 6,18,22,7,24,8). Could be
+encoded only by inventing composite place:number tokens, which the spec
+does not allow.</li>
+<li><strong>fogliani1568</strong>: Result is George Lasry’s (BnF cipher
+research report); the repo holds only his metadata, short reading
+excerpts and translations (lasry_entry.md, lasry/report/*). No
+transcription of the cipher signs and no key table are in the repository
+(profile key: ‘unknown’).</li>
+<li><strong>fr3575f56</strong>: Result is George Lasry’s (BnF cipher
+research report); the repo holds only his metadata, short reading
+excerpts and translations (lasry_entry.md, lasry/report/*). No
+transcription of the cipher signs and no key table are in the repository
+(profile key: ‘unknown’).</li>
+<li><strong>ljs51f48r</strong>: Plaintext is Arabic in Arabic script
+(key.json values are Arabic letters, one ambiguous ‘ح/ش’); the spec
+requires key values in lowercase a-z only and the repo gives no
+romanization, so no faithful a-z key can be written. Data exist if a
+romanization rule is adopted: transcription.txt (ff. 48r-48v and 21r
+l.1-5, 290 sign tokens, 29 labels, | = dividers) with key.json (29
+entries).</li>
+<li><strong>ostermann1737</strong>: Plaintext is Russian in Cyrillic
+(KEY.tsv values are Cyrillic letters, incl. ъ, ѣ and the ligature S28 =
+‘от’); the spec requires key values in lowercase a-z only and no
+transliteration is given in the repo, so no faithful a-z key can be
+written without inventing a romanization. Data are clean if a
+romanization rule is adopted: TRANSCRIPTION.tsv (20 lines, 788 sign
+tokens incl. divider S26 and marks, 34 labels S01-S34) with KEY.tsv; a
+second pass (second_pass_2026-12-04/) adds transcription
+corrections.</li>
+<li><strong>siena5</strong>: No transcription in the sign labels of the
+claimed key. Lasry’s key (key.md, codes A1..Z2, 26/44/67/74) has no
+matching ciphertext file in the repo; the only token-level transcription
+is the project’s earlier project_attempt/r4794.txt (different sign
+names, 160 tokens + digits), and the bridge between the two is a by-eye
+shape match that exists only inside a script
+(research/siena2308/verify_lasry.py, R4794_KEY_B), leaves signs N, LT,
+G, U unmatched, and agrees with the reading on 149/160 letters.
+reading.txt is not aligned token-by-token.</li>
+<li><strong>villeneuve1737</strong>: No targets/villeneuve1737/ folder
+exists in the repository tree (tree.txt); the only files are under docs/
+(docs/steps/villeneuve1737.json,
+docs/reveal/villeneuve1737maurepas.json,
+docs/lasry/villeneuve1737/*.jpg, docs/villeneuve1737.html), which are
+site/presentation files, not the transcription/key data files the spec
+allows.</li>
+</ul>
+</body>
+</html>

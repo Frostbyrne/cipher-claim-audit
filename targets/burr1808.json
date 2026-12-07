@@ -1,0 +1,4 @@
+{
+ "target": "burr1808",
+ "skip": "Period-6 Vigenère over numbers 1-26 (key.txt: cipher = plain + shift by key place, key restarting at each section), so the same cipher number stands for different letters by position; there is no single token-type -> value key as the spec requires. Data available: transcription.txt / numbers_*.txt (about 967 numbers, English) and key.txt (shift table 6,18,22,7,24,8). Could be encoded only by inventing composite place:number tokens, which the spec does not allow."
+}
