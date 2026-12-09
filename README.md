@@ -1,5 +1,7 @@
 # cipher-claim-audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011762.svg)](https://doi.org/10.5281/zenodo.25011762)
+
 Independent statistical audit of claimed historical-cipher decryptions. This first round covers the 45 readings that the [cyphersolver](https://github.com/dbourdeau/cyphersolver) project lists as **"complete, key recovered from ciphertext alone"**. That project invites independent checks.
 
 **Results:** see [`results/AUDIT.md`](results/AUDIT.md).
